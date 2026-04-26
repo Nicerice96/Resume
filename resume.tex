@@ -1,0 +1,220 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\renewcommand{\familydefault}{\sfdefault}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+% Custom commands
+
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-5pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+\newcommand{\resumeSubheadingSingle}[2]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{1pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{@{}l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.225in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-8pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Zarif Khan} \\[1pt]
+    {\small
+    \raisebox{-0.1\height}\faPhone~613-981-9377 ~
+    \raisebox{-0.2\height}\faEnvelope~\href{mailto:zarifzawadkhan96@gmail.com}{zarifzawadkhan96@gmail.com} ~
+    \raisebox{-0.2\height}\faLinkedin~\href{https://www.linkedin.com/in/zarif-khan-40aa62215}{linkedin.com/in/zarif-khan-40aa62215} ~
+    \raisebox{-0.2\height}\faGithub~\href{https://github.com/Nicerice96}{github.com/Nicerice96}
+    } \\[1pt]
+    {\small \textbf{Security Clearance:} Secret Level II (Active)}
+\end{center}
+
+%-----------EDUCATION-----------
+
+ \section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Carleton University}{Graduated 2025}
+      {Bachelor of Engineering in Software}{Ottawa, Ontario}
+      \resumeItemListStart
+        \resumeItem{\textbf{Dean's Honour List}}
+        \resumeItem{\textbf{Selected Coursework:} Data Structures, Software Methodology, Algorithms Analysis, Database Management, Machine Learning, Operating Systems, Systems Programming, Computer Architecture, Software Validation, Computer Vision, Cryptography}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-10pt}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+\item
+\begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+\textbf{Akkodis - LC4ISR} & \textbf{Ottawa, Ontario} \\
+\end{tabular*}\vspace{-8pt}
+
+\resumeSubheadingSingle
+{Systems Engineer (DevSecOps / CMDB Automation \& Integration)}{January 2026 -- Present}
+\resumeItemListStart
+\resumeItem{Built an \textbf{SBOM} ingestion pipeline using \textbf{OWASP Dependency-Track}, giving a multi-team defense program its first consistent view of software dependencies and CVE exposure.}
+\resumeItem{Automated OMS shortcode normalization against the \textbf{DND CMDB} schema using \textbf{Excel VBA}, resolving \textbf{77\%} of naming inconsistencies and eliminating a manual bottleneck in traceability reporting.}
+\resumeItem{Mapped OMS artifact shortcodes as foreign keys into \textbf{DLCSPM's Assyst-based CMDB}, making \textbf{250+ software components} traceable across program boundaries for the first time.}
+\resumeItem{Built tooling to track \textbf{Java version compliance} across configuration items, quantifying drift from program standards so high-risk components could be prioritized for remediation.}
+\resumeItem{Benchmarked legacy build processes against \textbf{Ansible playbook} patterns, producing coverage metrics that gave leadership a concrete basis for a program-wide \textbf{Infrastructure-as-Code} transition.}
+\resumeItem{Performed root cause analysis on deployment blockers, isolating \textbf{Ansible integration gaps} and cross-feature dependencies to directly unblock stalled pipeline releases.}
+\resumeItem{Coordinated \textbf{DevSecOps} adoption across \textbf{14 engineering teams} in a \textbf{SAFe} framework, leading PI planning enablers and driving SBOM integration across \textbf{Trivy}, \textbf{Artifactory}, and \textbf{Azure DevOps}.}
+\resumeItemListEnd
+
+
+\resumeSubheadingSingle
+{Systems Engineer (Configuration Management \& Obsolescence)}{October 2025 -- December 2025}
+\resumeItemListStart
+\resumeItem{Normalized obsolescence data across configuration items into the OMS Artifact Tracker, giving the program a single source of truth for component lifecycle status.}
+\resumeItem{Coordinated with SMEs and POs to validate configuration data for \textbf{controlled goods} constraints, ensuring compliance across sensitive hardware records.}
+\resumeItem{Standardized documentation workflows across distributed stakeholders, reducing inconsistencies in configuration records and improving audit readiness.}
+\resumeItemListEnd
+
+
+\resumeSubheading
+  {Ottawa General Hospital}{September 2024 -- April 2025}
+  {AI/ML Engineer (Capstone)}{Ottawa, Ontario}
+\resumeItemListStart
+  \resumeItem{\textbf{First author} on an \textbf{IEEE EMBC/MeMeA} conference paper evaluating vision-language models for automated \textbf{NICU} procedure documentation, directly addressing the clinical burden of manual resuscitation charting.}
+  \resumeItem{Fine-tuned \textbf{LLaVA-NeXT-Video} via \textbf{QLoRA} to classify \textbf{8 neonatal interventions} from RGB video, achieving \textbf{88.3\%} accuracy and \textbf{80.6\%} macro-average precision so the model could reliably distinguish procedures in a real clinical setting.}
+  \resumeItem{Curated a \textbf{2,506-clip} dataset from YouTube tutorials, \textbf{CHEO} simulations, and lab recordings with strict source separation between train and test sets, preventing data leakage and ensuring results reflected real generalization.}
+  \resumeItem{Built a training pipeline in \textbf{Python} that labeled clips in \textbf{JSON}, preprocessed tensor shapes, evaluated against a held-out test set, and produced \textbf{Seaborn} confusion matrices, running \textbf{20+ iterations} across \textbf{L4} and \textbf{A100 GPUs} as jobs grew past \textbf{8 hours}.}
+  \resumeItem{Validated model generalization by comparing \textbf{100\%} accuracy on controlled lab clips against \textbf{68.5\%} on diverse YouTube clips, confirming the model learned meaningful clinical features rather than environment-specific shortcuts, well above the \textbf{12.5\%} random baseline.}
+  \resumeItem{Built a real-time system where an \textbf{Intel RealSense D435i} captured \textbf{5-second clips}, sent them via \textbf{ngrok} to a \textbf{Colab} backend for inference, and displayed results in a \textbf{multithreaded Tkinter} UI so a nurse could review a full procedure log immediately after resuscitation.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+        \resumeProjectHeading
+          {{\textbf{Amazon-inspired Web App}}}{\small \textbf{Java, Spring Boot, PostgreSQL, Azure, Docker, AJAX, jQuery, Thymeleaf}}
+          \resumeItemListStart
+            \resumeItem{Designed and built a full-stack e-commerce application from scratch, supporting book search, \textbf{JWT}-based authentication, and secure checkout across \textbf{1,000+} mock listings using \textbf{Java, Spring Boot, PostgreSQL}, and \textbf{Azure App Services}.}
+            \resumeItem{Built scalable \textbf{RESTful APIs} with \textbf{Spring Boot's CRUDRepository} and \textbf{JDBC}, integrating front-end features via \textbf{AJAX/jQuery} and \textbf{Thymeleaf} to deliver real-time page updates without full reloads.}
+            \resumeItem{Architected core backend systems and automated \textbf{CI/CD} workflows, coordinating technical alignment across the team through Agile syncs, version-controlled documentation, and \textbf{Kanban}-based sprint planning.}
+          \resumeItemListEnd
+          
+               \vspace{10pt}
+
+        \resumeProjectHeading
+          {{\textbf{LLM-Powered ML Agent}}}{\small \textbf{Python, Scikit-learn, PyTorch, Groq API, OpenML}}
+          \resumeItemListStart
+            \resumeItem{Built an AI-driven ML agent using the \textbf{Groq LLM API} to autonomously orchestrate end-to-end ML workflows across \textbf{3+ datasets} (Iris, Penguins, CIFAR-10), from ingestion through evaluation and visualization.}
+            \resumeItem{Engineered modular backend tooling for dataset preprocessing, model training, and evaluation in \textbf{Python}, cutting ML iteration time by \textbf{60\%} and enabling fast, reproducible experimentation.}
+            \resumeItem{Achieved \textbf{92\%+} classification accuracy using structured pipelines in \textbf{Scikit-learn} and \textbf{PyTorch} across all datasets, validating consistent performance and deployment-readiness across diverse data types.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%-----------TECHNICAL SKILLS-----------
+\vspace{6pt}
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Bash, Java, SQL, C/C++, Go, JavaScript, HTML/CSS} \\
+     \textbf{DevSecOps \& Security}{: OWASP Dependency Track, Trivy, Snyk, CI/CD Pipelines, CVE Management} \\
+     \textbf{Databases \& Tools}{: PostgreSQL, MySQL, MongoDB, CMDB, Excel Automation (VBA)} \\
+     \textbf{Cloud \& Infrastructure}{: Azure, Docker, GitHub, Linux/Unix} \\
+     \textbf{Frameworks \& Libraries}{: Spring Boot, PyTorch, TensorFlow, jQuery, OpenCV, AJAX} \\
+     \textbf{Enterprise Technologies}{: Sharepoint, IBM EWM, Confluence, Citrix Workspace, EIS} \\
+     \textbf{Methodologies}{: Agile/Scrum, SAFe, Kanban, DevOps, Version Control} \\
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+\end{document}
